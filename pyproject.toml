@@ -1,0 +1,14 @@
+[project]
+name = "streak-cli"
+version = "1.0.0"
+description = "StreakCLI — quản lý thói quen + streak với calendar heatmap (SQLite, 0 dependency)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "StreakCLI contributors" }]
+
+[project.scripts]
+streak_cli = "streak_cli.cli:main"
+
+[tool.setuptools]
+packages = ["streak_cli"]

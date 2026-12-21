@@ -1,3 +1,8 @@
+node_modules/
 __pycache__/
-*.pyc
-.streak_cli/
+*.egg-info/
+.venv/
+dist/
+build/
+*.log
+.DS_Store
